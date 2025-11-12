@@ -1,0 +1,12 @@
+[project]
+name = "sales-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=2.7.2",
+    "openai-agents>=0.5.0",
+    "python-dotenv>=1.2.1",
+    "sendgrid>=6.12.5",
+]
